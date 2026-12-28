@@ -1,3 +1,6 @@
+<img width="1917" height="917" alt="image" src="https://github.com/user-attachments/assets/e4929057-eb8d-4be9-9bbe-4caeae90d109" />
+<img width="1896" height="913" alt="image" src="https://github.com/user-attachments/assets/426b4381-856d-4619-b941-34bbfed8f3dd" />
+
 # Stockwise — Inventory Management
 
 A responsive inventory workspace built with React and JSX, Tailwind CSS, Express, PostgreSQL, and Prisma ORM. Stockwise provides role-based access for administrators, vendors, and read-only users; product, category, and customer management; stock adjustments; sales and payments; notifications; and spreadsheet/print exports.
